@@ -1,7 +1,7 @@
 # Day 01-Python Basics
 My first day of learning Python.
 
-##Topics
+###Topics
 - Variables
 - print()
 - input()
